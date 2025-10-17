@@ -1,0 +1,9 @@
+Create an Express.js API with a single endpoint /products that manages a simple product inventory using a local file named products.json as storage.
+No external database should be used — all operations must read and write data to this file. 
+Sample products.json: [{"id":1,"name":"Laptop","price":60000,"inStock":true}, {"id":2,"name":"Mouse","price":800,"inStock":true}] Requirements: 
+GET /products → return all products. 
+POST /products → accept {"name":"Keyboard","price":1500,"inStock":true}, assign an auto-incremented id, append to products.json, and return the new product.
+PUT /products/:id → update an existing product’s details (e.g., price or stock status). 
+DELETE /products/:id → remove the product with the given id and return a success message. 
+Constraints: Use Node.js, Express, and fs module only. Handle missing files, invalid inputs, and non-existent IDs gracefully. 
+Bonus Task: Create a GET /products/instock endpoint that returns only the products where inStock is true.
